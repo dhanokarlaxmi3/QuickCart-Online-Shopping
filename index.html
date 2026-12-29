@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickCart - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Quick<span>Cart</span></a>
+    <nav><a href="#products">Products</a><a href="#about">About</a></nav>
+    <button class="cart-button" id="cartToggle">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">SIMPLE • SMART • SECURE</p>
+        <h1>Find what you love.<br><span>Shop with ease.</span></h1>
+        <p class="hero-copy">Explore everyday essentials, add your favourites to the cart, and manage your order in one place.</p>
+        <a class="primary-link" href="#products">Explore products</a>
+      </div>
+      <div class="hero-art" aria-label="Shopping bags illustration">
+        <div class="sun"></div><div class="bag bag-one">QC</div><div class="bag bag-two"></div>
+        <div class="floating-tag">GOOD<br>CHOICE</div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div>
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Electronics">Electronics</button>
+        <button class="filter" data-category="Fashion">Fashion</button>
+        <button class="filter" data-category="Lifestyle">Lifestyle</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">ABOUT QUICKCART</p><h2>A mini e-commerce experience</h2></div>
+      <p>This student project demonstrates product browsing, category filtering, search, cart management and browser storage using HTML, CSS and JavaScript.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-head"><h2>Your cart</h2><button id="closeCart" class="close-btn" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-line"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button class="checkout" id="checkoutBtn">Place demo order</button>
+      <p class="demo-note">Demo checkout only — no real payment is collected.</p>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <footer>© 2026 QuickCart · Student portfolio project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
